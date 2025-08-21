@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jastrzębskie Kupony</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .header h1 {
+            color: #2c7a2c;
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .header p {
+            font-size: 1.2em;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .magic-word {
+            background: linear-gradient(45deg, #2c7a2c, #4caf50);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 0 5px;
+            box-shadow: 0 4px 15px rgba(44,122,44,0.3);
+        }
+
+        .firms-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .firm-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 5px solid #2c7a2c;
+        }
+
+        .firm-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+
+        .firm-name {
+            font-size: 1.4em;
+            font-weight: bold;
+            color: #2c7a2c;
+            margin-bottom: 10px;
+        }
+
+        .firm-category {
+            background: #e8f5e8;
+            color: #2c7a2c;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .firm-address {
+            color: #666;
+            font-size: 0.95em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .firm-address a {
+            color: #2c7a2c;
+            text-decoration: none;
+        }
+
+        .firm-address a:hover {
+            text-decoration: underline;
+        }
+
+        .firm-description {
+            color: #555;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .firm-offer {
+            background: linear-gradient(45deg, #2c7a2c, #4caf50);
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            font-weight: bold;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .firm-offer::before {
+            content: "🎁";
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            font-size: 2em;
+            opacity: 0.3;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .firms-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏪 Jastrzębskie Kupony</h1>
+            <p>Odkryj wyjątkowe zniżki i bonusy w lokalnych firmach! Wystarczy, że podczas zakupów lub korzystania z usług powiesz magiczne hasło <span class="magic-word">„Jastrzębie ma rynek"</span> i otrzymasz specjalną ofertę. Wspieraj lokalny biznes i oszczędzaj jednocześnie!</p>
+        </div>
+
+        <div class="firms-grid">
+            <div class="firm-card">
+                <div class="firm-name">ProxyHub</div>
+                <div class="firm-category">Doradztwo biznesowe</div>
+                <div class="firm-address">Jastrzębie-Zdrój | <a href="https://www.proxyhub.pl/" target="_blank">www.proxyhub.pl</a></div>
+                <div class="firm-description">Kompleksowe doradztwo podatkowe, prawne oraz IT/cyberbezpieczeństwo. Pomagamy przedsiębiorcom rozwiązywać problemy biznesowe i zabezpieczać ich działalność.</div>
+                <div class="firm-offer">-10% na konsultację po podaniu hasła "Jastrzębie ma rynek"</div>
+            </div>
+
+            <div class="firm-card">
+                <div class="firm-name">GigaSell.AI</div>
+                <div class="firm-category">Technologia AI</div>
+                <div class="firm-address">Jastrzębie-Zdrój | <a href="https://gigasell.ai/" target="_blank">gigasell.ai</a></div>
+                <div class="firm-description">Innowacyjne rozwiązania AI dla biznesu. Wirtualny handlowiec zasilany sztuczną inteligencją, który pomoże zwiększyć sprzedaż i zautomatyzować procesy.</div>
+                <div class="firm-offer">DARMOWY pierwszy miesiąc dla przedsiębiorców z Jastrzębia, -50% dla pozostałych po podaniu hasła "Jastrzębie ma rynek"</div>
+            </div>
+
+            <div class="firm-card">
+                <div class="firm-name">Fotobudka Jastrzębie</div>
+                <div class="firm-category">Rozrywka</div>
+                <div class="firm-address">Jastrzębie-Zdrój | <a href="https://www.facebook.com/profile.php?id=61568017752001" target="_blank">Facebook</a></div>
+                <div class="firm-description">Profesjonalna fotobudka na wesela, urodziny, imprezy firmowe i inne wydarzenia. Wysokiej jakości zdjęcia, natychmiastowe wydruki i niezapomniane wspomnienia.</div>
+                <div class="firm-offer">-100 zł na 2- i 3-godzinne pakiety fotobudki po podaniu hasła "Jastrzębie ma rynek"</div>
+            </div>
+
+            <div class="firm-card">
+                <div class="firm-name">Queen vol. 2</div>
+                <div class="firm-category">Lokal rozrywkowy</div>
+                <div class="firm-address">Jastrzębie-Zdrój | <a href="https://www.facebook.com/profile.php?id=100063508722270" target="_blank">Facebook</a></div>
+                <div class="firm-description">Kultowe miejsce w centrum Jastrzębia z unikalną atmosferą. Oferujemy szeroką gamę drinków, w tym autorski drink "Jastrzębie nie ma rynku".</div>
+                <div class="firm-offer">-2 zł na drink "Jastrzębie nie ma rynku" po podaniu hasła "Jastrzębie-Zdrój MEMY"</div>
+            </div>
+
+            <div class="firm-card">
+                <div class="firm-name">NKT Group</div>
+                <div class="firm-category">Usługi brukarskie</div>
+                <div class="firm-address">Jastrzębie-Zdrój | <a href="https://nktgroup.pl/" target="_blank">nktgroup.pl</a></div>
+                <div class="firm-description">Specjalizujemy się w profesjonalnych pracach brukarskich - podjazdy, chodniki, tarasy, place. Wieloletnie doświadczenie i najwyższa jakość wykonania.</div>
+                <div class="firm-offer">-5% na wszystkie prace brukarskie po podaniu hasła "Jastrzębie ma rynek"</div>
+            </div>
+
+            <div class="firm-card">
+                <div class="firm-name">Kreatornia wnętrz</div>
+                <div class="firm-category">Projektowanie wnętrz</div>
+                <div class="firm-address">Jastrzębie-Zdrój | <a href="https://www.facebook.com/kreatorniawnetrz" target="_blank">Facebook</a></div>
+                <div class="firm-description">Tworzymy funkcjonalne i estetyczne wnętrza dopasowane do Twoich potrzeb. Specjalizujemy się w projektowaniu łazienek, kuchni i całych mieszkań.</div>
+                <div class="firm-offer">-100 zł na projekt łazienki w bloku lub łazienki do 4,5 m² po podaniu hasła "Jastrzębie ma rynek"</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>🌟 Akcja "Jastrzębskie Kupony" - wspieramy lokalny biznes! 🌟</p>
+            <p>Pamiętaj o magicznym haśle: <span class="magic-word">„Jastrzębie ma rynek"</span></p>
+        </div>
+    </div>
+</body>
+</html>
